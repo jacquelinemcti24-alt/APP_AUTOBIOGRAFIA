@@ -1,0 +1,20 @@
+{ 
+  "nombreApp" : "Mi Autobiografía",
+  "rutas" : [
+    {
+      "ruta" : "heart",
+      "icon" : "person_outline",
+      "texto": "¿Quién soy?"
+    },
+    {
+      "ruta" : "time_solid",
+      "icon" : "favorite_border",
+      "texto": "Pasatiempos"
+    },
+    {
+      "ruta" : "fa-family",
+      "icon" : "family_restroom_outlined",
+      "texto": "Mi familia"
+    }
+  ]
+}
